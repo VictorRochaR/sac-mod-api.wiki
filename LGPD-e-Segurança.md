@@ -26,6 +26,13 @@ Os embeddings rodam localmente, e nada é enviado a terceiros nessa etapa.
 
 Testes: `test_chat_redacts_personal_data_before_reaching_llm_and_logs`, `test_personal_data_in_reviews_is_redacted_before_storage`, `test_secrets_are_never_stored_or_returned_in_clear`.
 
+### Dados
+
+O catálogo e as políticas da demo (demo/catalogo.csv e demo/politicas.md) são sintéticos.
+Catálogos reais de lojistas têm restrição comercial e podem conter dados de clientes,
+então não podem ser publicados num repositório público.
+Em produção, cada lojista envia o próprio catálogo pela API.
+
 ## 3. Direitos do titular e rotas correspondentes
 
 O titular faz o pedido ao lojista (controlador), que usa a API:
